@@ -1,0 +1,16 @@
+{
+  "name": "car-booking",
+  "version": "1.0.0",
+  "description": "a website for car bookings",
+  "keywords": [
+    "car",
+    "booking"
+  ],
+  "license": "ISC",
+  "author": "Zer0.00",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
